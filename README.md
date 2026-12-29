@@ -4,11 +4,32 @@
 
 🔗 **Play now:** `https://Abhisheksinha1506.github.io/git-games-hub/`
 
----
-
 
 ![git-games-hub Architecture](docs/architecture.svg)
 
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (HTML/JavaScript)"]
+        UI["package.json, index.html"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["startTimer, stopTimer, _fmt, StepRunner"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No automated test suite detected"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
+
+---
 ## 🕹️ Games
 
 | Game | Concept | Difficulty |
