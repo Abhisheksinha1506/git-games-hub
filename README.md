@@ -6,6 +6,9 @@
 
 ---
 
+
+![git-games-hub Architecture](docs/architecture.svg)
+
 ## 🕹️ Games
 
 | Game | Concept | Difficulty |
