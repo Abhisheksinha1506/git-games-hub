@@ -188,3 +188,13 @@ git-games-hub/
 ## 📜 License
 
 MIT — play, fork, learn, share.
+
+## Development & Scripts
+
+Install Node.js dependencies (for linting and README validation):
+
+```bash
+npm install
+npm run lint       # Run ESLint on engine.js and overlay.js
+npm run validate   # Run .github/scripts/validate-readme.js
+```
